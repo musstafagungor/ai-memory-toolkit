@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {"text": "Prefer metric units in examples.", "share": true},
+    {"text": "Example private note; not exported.", "share": false}
+  ]
+}
